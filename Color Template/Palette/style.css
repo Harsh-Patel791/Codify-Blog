@@ -1,0 +1,42 @@
+* {
+margin: 10;
+padding: 0;
+}
+
+ /* CSS for the boxes */
+ .row {
+    overflow: hidden; /* Clear float */
+  }
+  .box {
+    width: 200px;
+    height: 200px;
+    background-color: #ccc;
+    margin: 20px;
+    float: left;
+    border-radius: 100px;
+  }
+
+
+  nav ul{
+    overflow: hidden;
+    width: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items:flex-end;
+    background-color: rgba(122, 122, 122, 0.596);
+    border-radius: 30px;
+    backdrop-filter: blur(20px);
+  }
+
+  nav ul li{
+    text-decoration: none;
+    list-style: none;
+    /* padding: 20px; */
+    margin: 20px;
+  }
+
+  nav ul .logo{
+  margin: 10px;
+  color: rgb(136, 0, 255);
+  text-decoration: none;
+  }

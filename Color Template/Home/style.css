@@ -1,0 +1,43 @@
+body{
+    background-color: rgb(227, 227, 227);
+    scroll-behavior: smooth;
+}
+
+
+
+
+.explore-more{
+    text-decoration: none;
+    color: #0d6efd;
+}
+
+.explore-more:hover{
+    background-color: #0d6efd;
+    color: white;
+    text-decoration: none;
+}
+
+.color-template:hover{
+box-shadow: 7px 7px 6px rgb(169, 169, 169);
+box-shadow: 8px 7px 6px rgb(168, 168, 168);
+
+transition: 0.3s;
+}
+
+
+
+
+
+@media (min-width: 780px) {
+
+
+
+    body{
+        font-size: 10px;
+    }
+
+   div .container .welcome{
+        font-size: 1px;
+    }
+
+}

@@ -1,0 +1,105 @@
+/* .code-container {
+    position: relative;
+    margin: 20px;
+    width: 80vh;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background-color: #282c34;
+    border-radius: 4px;
+  }
+  
+  #code-block {
+    overflow-x: auto;
+    padding: 10px;
+    background-color: #282c34;
+    color: #61dafb;
+    border-radius: 4px;
+  }
+  
+  #copy-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 10px;
+    background-color: #61dafb;
+    border: none;
+    color: #282c34;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  #copy-button:hover {
+    background-color: #21a1f1;
+  }
+   */
+
+
+
+   .code-container {
+    position: relative;
+    margin: 20px;
+    width: 80vw;
+    max-width: 80vh;
+    padding: 10px;
+    border: 1px solid #ddd;
+    background-color: #282c34;
+    border-radius: 4px;
+    box-sizing: border-box;
+    z-index: 1;
+  }
+
+  #code-block {
+    overflow-x: auto;
+    padding: 10px;
+    background-color: #282c34;
+    color: #61dafb;
+    border-radius: 4px;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+  }
+
+  #copy-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 10px;
+    background-color: #61dafb;
+    border: none;
+    color: #282c34;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  #copy-button:hover {
+    background-color: #21a1f1;
+  }
+
+  @media (max-width: 768px) {
+    .code-container {
+      width: 90vw;
+      margin: 10px;
+      padding: 8px;
+    }
+
+    #code-block {
+      padding: 8px;
+    }
+
+    #copy-button {
+      top: 5px;
+      right: 5px;
+      padding: 4px 8px;
+    }
+  }
+
+
+
+/* 
+  @media screen and (max-width: 720px) {
+  
+    .code-container {
+
+    }
+
+
+} */

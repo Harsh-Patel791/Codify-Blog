@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact Page</title>
+  <style>
+    /* CSS styles */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #111827;
+      margin: 0;
+      padding: 0;
+      color: white;
+      overflow: hidden;
+    }
+
+    #home{
+      background-color: #c382ff;
+      color: white;
+      padding: 10px;
+      border-radius: 10px;
+      position: relative;
+      text-decoration: none;
+      margin: 20px;
+      top: 20px;
+    }
+
+    .container {
+      width: 400px;
+      margin: 50px auto;
+      padding: 20px;
+      background-color: #f0f0f01f;
+      backdrop-filter: blur(20px);
+      border-radius: 5px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      bottom: 400px;
+      position: relative;
+    }
+
+    .container h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .form-group input[type="text"],
+    .form-group textarea {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      box-sizing: border-box;
+      background-color: #111827;
+      color: white;
+    }
+
+    .form-group textarea {
+      background-color: #111827;
+      height: 100px;
+      color: white;
+    }
+
+    .form-group button {
+      padding: 10px 20px;
+      background-color: #9900ff;
+      border: 2px solid white;      
+      color: #fff;
+      font-weight: 600;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+
+    .form-group button:hover {
+      background-color:#6a00b1;
+      border: 2px solid rgb(224, 224, 224);
+    }
+
+    .crl{
+      /* background-color: rgb(170, 65, 255); */
+      border-radius: 40px;
+      position: relative;
+      margin: 0;
+    }
+
+    .circle1{
+      background: linear-gradient( 150deg, pink, rgb(184, 0, 250), rgb(55, 0, 255)); 
+      width: 0px;
+      padding: 50px;
+      top: 120px;
+      left: 500px;
+      border-radius: 200px;
+    }
+
+    .circle2{
+      background: linear-gradient( 200deg, pink, rgb(184, 0, 250), rgb(55, 0, 255)); 
+      width: 0px;
+      padding: 80px;
+      top: 400px;
+      left: 500px;
+      border-radius: 200px;
+    }
+
+    .circle3{
+      background: linear-gradient( 190deg, pink, rgb(184, 0, 250), rgb(55, 0, 255)); 
+      width: 0px;
+      padding: 60px;
+      top: 20px;
+      left: 900px;
+      border-radius: 200px;
+    }
+
+    .circle4{
+      background: linear-gradient( 150deg, pink, rgb(184, 0, 250), rgb(55, 0, 255)); 
+      width: 0px;
+      padding: 50px;
+      top: 40px;
+      left: 800px;
+      border-radius: 200px;
+    }
+
+    @media screen and (max-width: 720px) {
+
+      .circle1{
+    background: linear-gradient( 70deg, pink, rgb(184, 0, 250), rgb(55, 0, 255)); 
+    left: 10px;
+    top: 70px;
+    padding: 60px;
+    border-radius: 100px;
+   }
+
+   .circle2{
+    background: linear-gradient( 200deg, pink, rgb(184, 0, 250), rgb(55, 0, 255)); 
+    left: 30px;
+    top:350px;
+    padding: 50px;
+    border-radius: 100px;
+   }
+
+   .circle3{
+    background: linear-gradient( 240deg, pink, rgb(184, 0, 250), rgb(55, 0, 255)); 
+    left: 260px;
+    top: 30px;
+    padding: 60px;
+    border-radius: 100px;
+   }
+
+   
+   .circle4{
+      background: linear-gradient( 150deg, pink, rgb(184, 0, 250), rgb(55, 0, 255)); 
+      width: 0px;
+      padding: 50px;
+      top: -310px;
+      left: 400px;
+      border-radius: 200px;
+    }
+
+
+    }
+
+
+
+  </style>
+</head>
+<body>
+
+<a href="/home/index.html" id="home">Home</a>
+  
+  <div class="circle1 crl"></div>
+  <div class="circle2 crl"></div>
+  <div class="circle3 crl"></div>
+  <div class="circle4 crl"></div>
+
+
+
+  <div class="container">
+    <h1>Contact Us</h1>
+    <form id="contactForm">
+      <div class="form-group">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email" required>
+      </div>
+      <div class="form-group">
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required></textarea>
+      </div>
+      <div class="form-group">
+        <button type="submit">Send</button>
+      </div>
+    </form>
+  </div>
+
+  <script>
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+  event.preventDefault(); // Prevent the form from submitting
+
+  // Get form data
+  var name = document.getElementById("name").value;
+  var email = document.getElementById("email").value;
+  var message = document.getElementById("message").value;
+
+  // Perform form validation
+  if (name.trim() === "" || email.trim() === "" || message.trim() === "") {
+    alert("Please fill in all fields.");
+    return;
+  }
+
+  // Prepare the email parameters
+  var templateParams = {
+    from_name: name,
+    from_email: email,
+    message: message
+  };
+
+  // Send the email using EmailJS
+  emailjs.send('<hp7337666@gmail.com>', '<hp7337666@gmail.com>', templateParams)
+    .then(function(response) {
+      // Clear form fields after successful submission
+      document.getElementById("name").value = "";
+      document.getElementById("email").value = "";
+      document.getElementById("message").value = "";
+
+      alert("Form submitted successfully!");
+    }, function(error) {
+      alert("An error occurred. Please try again later.");
+    });
+});
+
+  </script>
+  
+  <script src="https://cdn.emailjs.com/sdk/2.6.4/email.min.js"></script>
+
+
+
+
+</body>
+</html>

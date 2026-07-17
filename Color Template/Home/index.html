@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColorWave</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="/Home/style.css">
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Your custom styles go here -->
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .color-template {
+            margin: 20px;
+            padding: 20px;
+            border: 1px solid #dee2e6;
+            border-radius: 5px;
+            background-color: #fff;
+        }
+
+        .copy-btn {
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg bg-primary" style="position:relative;">
+        <div class="container-fluid">
+          <a class="navbar-brand text-light" href="#">ColorWave</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active text-light" aria-current="page" href="/home/index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-light" href="/Color Template/Palette/index.html">Palette</a>
+              </li>
+
+              <div class="dropdown" data-bs-theme="dark">
+                <button class="btn btn-secondary dropdown-toggle bg-primary border border-primary" type="button" id="dropdownMenuButtonDark" data-bs-toggle="dropdown" aria-expanded="false">
+                  Colors
+                </button>
+
+                <ul class="dropdown-menu" aria-labelledby="dropdownMenuButtonDark">
+                  <li><a class="dropdown-item" href="#">Bootstrap</a></li>
+                  <li><a class="dropdown-item" href="#Red">Red Shades</a></li>
+                  <li><a class="dropdown-item" href="#Orange">Orange Shades</a></li>
+                  <li><a class="dropdown-item" href="#Yello">Yellow Shades</a></li>
+                  <li><a class="dropdown-item" href="#Purple">Purple Shades</a></li>
+
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Separated link</a></li>
+                </ul>
+              </div>
+
+              <li class="nav-item">
+                <a class="nav-link active text-light" href="/Buttons/index.html">Buttons</a>
+              </li>
+
+
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="/About/about.html">About</a>
+                  </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+
+
+
+
+
+
+                      <!-- color card templates -->
+
+    <div class="container mt-5">
+        <h1 class="mb-4 welcome" style="font-size: 150px;">Hello, we welcome you to <span style="color: rgb(91, 0, 237);">Color</span><span style="color: #0d6efd;">Wave</a></h1>
+        <hr>
+        <h1 id="bootstrap"><b>Bootstrap color code</b>  <i class="fa fa-code"></i>  <i class="fa fa-arrow-right"></i> </h1>
+
+        <div class="row">
+
+            <!-- Color Template 1 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="color-template bg-primary border border-primary">
+                    <h3 style="color: white;">Primary</h3>
+                    <p style="color: white;">Bootstrap ( Primary )</p>
+                    <pre><code class="html" id="template1Code" style="color: white;" >background-color: #0d6efd;</code></pre>
+                    <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template1Code')">Copy Code</button>
+                </div>
+            </div>
+
+            <!-- Color Template 2 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="color-template bg-secondary border border-secondary">
+                    <h3 style="color: white;">Secondary </h3>
+                    <p style="color: white;">Bootstrap ( Secondary )</p>
+                    <pre><code class="html" id="template2Code" style="color: #fff;">background-color: #6c757d;</code></pre>
+                    <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template2Code')">Copy Code</button>
+                </div>
+            </div>
+
+            <!-- Color Template 3 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="color-template bg-danger border border-danger">
+                    <h3 style="color: white;">Danger</h3>
+                    <p style="color: white;">Bootstrap ( Danger )</p>
+                    <pre><code class="html" id="template3Code" style="color: white;" > background-color: #dc3545;</code></pre>
+                    <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                </div>
+            </div>
+
+            <!-- Color Template 4 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="color-template bg-warning border border-warning">
+                    <h3>Warning</h3>
+                    <p>Bootstrap ( Warning )</p>
+                    <pre><code class="html" id="template4Code">background-color: #ffc107;</code></pre>
+                    <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template4Code')">Copy Code</button>
+                </div>
+            </div>
+
+            <!-- Color Template 5 -->
+             <div class="col-lg-3 col-md-6">
+                <div class="color-template bg-info border border-info">
+                    <h3>Info</h3>
+                    <p>Bootstrap ( Info. )</p>
+                    <pre><code class="html" id="template3Code">background-color: #0dcaf0;</code></pre>
+                    <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                </div>
+            </div>
+             <br>
+
+
+
+
+
+
+
+
+             <!-- Red -->
+
+          <h1 style="margin-top: 40px;"><b>Other color codes</b> <i class="fa fa-arrow-right"></i></h1>
+            <hr>
+                    
+
+            <h1 id="Red"><i>Red Shades</i></h1>
+            <!-- Red -->
+            <div class="col-lg-3 col-md-6">
+                <div class="color-template" style="background-color: #ff2e2e;  font-family:Verdana, Geneva, Tahoma, sans-serif;">
+                    <h3>TART</h3>
+                    <p>Light Red</p>
+                    <pre><code class="html" id="template3Code" style="color: white;" > background-color: #ff2e2e;</code></pre>
+                    <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                </div>
+            </div>
+
+            <!-- Color Template 5 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="color-template" style="background-color: #ff0000;  font-family:Verdana, Geneva, Tahoma, sans-serif;">
+                    <h3>RAD</h3>
+                    <p>Deep Red</p>
+                    <pre><code class="html" id="template3Code" style="color: white;" > background-color: #ff0000;</code></pre>
+                    <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                </div>
+            </div>
+
+            <!-- Color Template 5 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="color-template"  style="background-color: #ff2400;  font-family:Verdana, Geneva, Tahoma, sans-serif;">
+                    <h3>SCARLET</h3>
+                    <p>Light Red</p>
+                    <pre><code class="html" id="template3Code" style="color: white;" > background-color: #ff2400;</code></pre>
+                    <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                </div>
+            </div>
+
+            <!-- Color Template 5 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="color-template" style="background-color: #da012d; font-family:Verdana, Geneva, Tahoma, sans-serif;">
+                    <h3>AMARANTH RED</h3>
+                    <p>Brounish Red</p>
+                    <pre><code class="html" id="template3Code" style="color: white;" > background-color: #da012d;</code></pre>
+                    <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                </div> 
+                    <a style="position:relative; left: 180px;" class="explore-more border border-primary rounded">Explore more...</a>
+            </div>
+             <br>
+            <!-- Add more color templates as needed -->
+
+
+
+
+
+
+
+
+
+
+
+            
+            <hr> 
+            <h1 id="Orange"><i>Orange Shades</i></h1>
+            <!-- Red -->
+            <div class="col-lg-3 col-md-6">
+                <div class="color-template" style="background-color: #ff4500;  font-family:Verdana, Geneva, Tahoma, sans-serif;">
+                    <h3>Orange Red</h3>
+                    <p>Raddish Orange</p>
+                    <pre><code class="html" id="template3Code" style="color: white;" > background-color: #ff4500;</code></pre>
+                    <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                </div>
+            </div>
+
+            <!-- Color Template 5 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="color-template" style="background-color: #ff5a36;  font-family:Verdana, Geneva, Tahoma, sans-serif;">
+                    <h3>Portland Orange</h3>
+                    <p>Orange</p>
+                    <pre><code class="html" id="template3Code" style="color: white;" > background-color: #ff5a36;</code></pre>
+                    <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                </div>
+            </div>
+
+            <!-- Color Template 5 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="color-template" style="background-color: #ff6e4a;  font-family:Verdana, Geneva, Tahoma, sans-serif;">
+                    <h3>Outrageous Orange</h3>
+                    <p>Light Orange</p>
+                    <pre><code class="html" id="template3Code" style="color: white;" > background-color: #ff6e4a;</code></pre>
+                    <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                </div>
+            </div>
+
+            <!-- Color Template 5 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="color-template" style="background-color: #ff6700;  font-family:Verdana, Geneva, Tahoma, sans-serif;">
+                    <h3>International Orange</h3>
+                    <p>Pure Orange</p>
+                    <pre><code class="html" id="template3Code" style="color: white;" > background-color: #ff6700;</code></pre>
+                    <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                </div>
+                <a style="position:relative; left: 180px;" class="explore-more border border-primary rounded"  href="">Explore more...</a>
+
+            </div>
+                <br>
+            <!-- Add more color templates as needed -->
+
+    
+    
+    
+    
+
+
+
+
+    
+    
+            <hr> 
+            <h1 id="Yello"><i>Yello Shades</i></h1>
+            <!-- Red -->
+            <div class="col-lg-3 col-md-6">
+                <div class="color-template" style="background-color: #ffea00;  font-family:Verdana, Geneva, Tahoma, sans-serif;">
+                    <h3>MIDDLE</h3>
+                    <p>Yellow</p>
+                    <pre><code class="html" id="template3Code" style="color: rgb(0, 0, 0);" > background-color: #ffea00;</code></pre>
+                    <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                </div>
+            </div>
+
+            <!-- Color Template 5 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="color-template" style="background-color: #ffd400;  font-family:Verdana, Geneva, Tahoma, sans-serif;">
+                    <h3>CYBER</h3>
+                    <p>Cyber Yello</p>
+                    <pre><code class="html" id="template3Code" style="color: rgb(0, 0, 0);" > background-color: #ffd400;</code></pre>
+                    <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                </div>
+            </div>
+
+            <!-- Color Template 5 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="color-template" style="background-color: #ffd700;  font-family:Verdana, Geneva, Tahoma, sans-serif;">
+                    <h3>GOLD</h3>
+                    <p>Bootstrap ( Danger )</p>
+                    <pre><code class="html" id="template3Code" style="color: rgb(0, 0, 0);" > background-color: #ffd700;</code></pre>
+                    <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                </div>
+            </div>
+
+            <!-- Color Template 5 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="color-template" style="background-color: #ffb100;  font-family:Verdana, Geneva, Tahoma, sans-serif;">
+                    <h3>Honey</h3>
+                    <p>Hoeny Yello</p>
+                    <pre><code class="html" id="template3Code" style="color: rgb(0, 0, 0);" > background-color: #ffb100;</code></pre>
+                    <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                </div>
+                <a style="position:relative; left: 180px;" class="explore-more border border-primary rounded"  href="">Explore more...</a>
+            </div>
+               <br>
+    
+    
+    
+    
+    
+    
+    
+    
+               <hr> 
+               <h1 id="Purple"><i>Purple Shades</i></h1>
+               <!-- Red -->
+               <div class="col-lg-3 col-md-6">
+                   <div class="color-template" style="background-color: #9c89ff; font-family:Verdana, Geneva, Tahoma, sans-serif;">
+                       <h3 style="color: white;">LIGHT STATE BLUE</h3>
+                       <p style="color: white;">Light Purple</p>
+                       <pre><code class="html" id="template3Code" style="color: rgb(255, 255, 255);" > background-color: #9c89ff;</code></pre>
+                       <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                   </div>
+               </div>
+   
+               <!-- Color Template 5 -->
+               <div class="col-lg-3 col-md-6">
+                   <div class="color-template" style="background-color: #7e38b7;  font-family:Verdana, Geneva, Tahoma, sans-serif;">
+                       <h3 style="color: white;">PURPLE HEART</h3>
+                       <p style="color: white;">Creamy Purple</p>
+                       <pre><code class="html" id="template3Code" style="color: rgb(255, 255, 255);" > background-color: #7e38b7;</code></pre>
+                       <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                   </div>
+               </div>
+   
+               <!-- Color Template 5 -->
+               <div class="col-lg-3 col-md-6">
+                   <div class="color-template" style="background-color: #643b9f;  font-family:Verdana, Geneva, Tahoma, sans-serif;">
+                       <h3 style="color: white;">ROYA PURPLE</h3>
+                       <p style="color: white;">Dark Purple</p>
+                       <pre><code class="html" id="template3Code" style="color: rgb(255, 255, 255);" > background-color: #643b9f;</code></pre>
+                       <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                   </div>
+               </div>
+   
+               <!-- Color Template 5 -->
+               <div class="col-lg-3 col-md-6">
+                   <div class="color-template" style="background-color: #795695;  font-family:Verdana, Geneva, Tahoma, sans-serif;">
+                       <h3 style="color: white;">BUTTERFLY BLUSH</h3>
+                       <p style="color: white;">Honey Purple</p>
+                       <pre><code class="html" id="template3Code" style="color: rgb(255, 255, 255);" > background-color: #795695;</code></pre>
+                       <button class="btn btn-primary copy-btn" onclick="copyToClipboard('template3Code')">Copy Code</button>
+                   </div>
+                   <a style="position:relative; left: 180px;" class="explore-more border border-primary rounded"  href="">Explore more...</a>
+               </div>
+                  <br>
+     
+    
+        </div>
+    </div>
+  </div>
+ </div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Bootstrap JS and Popper.js (for Bootstrap's JavaScript components) -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+
+    <!-- Clipboard.js library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.8/clipboard.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script>
+        function copyToClipboard(elementId) {
+            /* Get the text content from the specified element */
+            var textToCopy = document.getElementById(elementId).innerText;
+
+            /* Create a temporary textarea element to perform the copy operation */
+            var tempTextArea = document.createElement("textarea");
+            tempTextArea.value = textToCopy;
+            document.body.appendChild(tempTextArea);
+
+            /* Select and copy the text */
+            tempTextArea.select();
+            document.execCommand("copy");
+
+            /* Remove the temporary textarea element */
+            document.body.removeChild(tempTextArea);
+
+            /* Provide visual feedback (optional) */
+            alert("Code copied to clipboard!");
+        }
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+        <br>
+   <footer style="text-align: center; background-color:#0d6efd; color: white;">
+    @All rigths are reserved by Harsh 2023&
+   </footer>
+
+   <script src="/Home/script.js"></script>
+</body>
+
+</html>

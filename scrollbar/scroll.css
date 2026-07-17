@@ -1,0 +1,111 @@
+
+
+
+/* For Webkit browsers (e.g., Chrome, Safari) */
+::-webkit-scrollbar {
+    width: 10px; /* Set scrollbar width */
+    display: none;
+   
+}
+
+
+::-webkit-scrollbar-track {
+    background-color: rgb(43, 43, 78); /* Set track color */
+}
+    /* background-color: #a855f7; */
+    /* background-color: #37a1f3; */
+    /* background-color: #a0d2e6; */
+
+
+::-webkit-scrollbar-thumb {
+    background-color: #6b07f8; /* Set thumb color */
+
+    background-color: #077df8;
+    background-color: #37a1f3;
+
+    background-color: #a0d2e6;
+    background-color: #37a1f3;
+
+    background: linear-gradient(#0078f8,#68bdff);
+    border-radius: 10px; /* Round corners of thumb */
+}
+::-webkit-scrollbar-thumb:hover{
+    box-shadow:1px 1px 10px #9c31ff;
+    box-shadow:1px 1px 20px #41d6ff;
+}
+
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* for menu in webpage  */
+
+div.scrollmenu {
+    background-color: #333;
+    background-color: #1d2a35;
+    overflow: auto;
+    white-space: nowrap;
+  }
+
+  
+  div.scrollmenu a {
+    display: inline-block;
+    color: white;
+    text-align: center;
+    padding: 14px;
+    text-decoration: none;
+    
+  }
+  
+  /* div.scrollmenu a:hover { */
+    /* background-color: hsl(269, 100%, 51%); */
+    /* background-color: #057eff;
+  } */
+
+  div.scrollmenu a:hover{
+    background-color: #14202d;
+  }
+    div.scrollmenu a:active{
+    background-color: #057eff;
+  }
+  div.scrollmenu::-webkit-scrollbar {
+    width: 50px; /* Set the width of the scrollbar */
+  }
+  
+  div.scrollmenu::-webkit-scrollbar-thumb {
+    background-color: #888; /* Color of the scrollbar thumb */
+  }
+
+
+
+  /* ::-webkit-scrollbar-thumb {
+    background-color: #6e78ff;
+    border-radius: 3px;
+} */
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
